@@ -1,0 +1,32 @@
+html{
+    min-height: 100vh;
+}
+body {
+    background-color: #FA8072;
+    text-align: center;
+    color: darksalmon;
+    margin: 0;
+}
+ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    margin: 0;
+}
+li{
+    list-style: none;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+a{
+    color: salmon;
+    background-color: #FFA07A;
+    padding: 15px;
+    display: inline-block;
+    border-radius: 25px;
+    margin: 5px;
+}
+header{
+    background-color: #D96B59;
+}
